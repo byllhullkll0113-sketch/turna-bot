@@ -2,17 +2,17 @@
   "BTCUSDT": {
     "entry_price": null,
     "last_exit_bar_time": 1798209900000,
-    "last_processed_bar_time": 1798244100000,
+    "last_processed_bar_time": 1798265700000,
     "position": null,
     "stop_price": null
   },
   "ETHUSDT": {
-    "last_processed_bar_time": 1798244100000
+    "last_processed_bar_time": 1798265700000
   },
   "SOLUSDT": {
-    "last_processed_bar_time": 1798244100000
+    "last_processed_bar_time": 1798265700000
   },
   "SUIUSDT": {
-    "last_processed_bar_time": 1798244100000
+    "last_processed_bar_time": 1798265700000
   }
 }
